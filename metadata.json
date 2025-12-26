@@ -1,0 +1,7 @@
+{
+  "name": "NITROADS - Agencia de Diseño Gráfico de Élite",
+  "description": "Una agencia de branding y diseño gráfico de vanguardia inspirada en la estética geométrica moderna y paletas púrpuras vibrantes. Incluye consultoría de marca impulsada por IA.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
